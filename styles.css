@@ -23,13 +23,16 @@
             border: 0px;
             
         }
-        button{
+        .robot{
             border: 0px;
             border-radius: 3px;
             margin-top: 10px;
 
             background-color: rgb(152, 247, 58);
             width: 177px;
+        }
+        .ironMan{
+            background-color: rgb(44, 9, 238);
         }
         body{
             margin: 150px;
